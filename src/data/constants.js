@@ -238,6 +238,36 @@ export const FOOTER = {
 // ============================================================
 export const BLOGS = [
   {
+    id: 'construction-company-mohali',
+    metaTitle: 'Construction Company in Mohali | BOX Buildtech Building Experts',
+    metaDescription: 'Looking for a construction company in Mohali? BOX Buildtech brings structured planning, skilled civil execution, transparent reporting and quality to residential projects.',
+    title: 'Construction Company in Mohali: How Professional Construction Planning Creates Better Residential Homes',
+    category: 'Construction Company',
+    author: 'BOX BUILDtech',
+    date: '2026',
+    image: '/src/assets/Construction Company in Mohali How Professional Construction Planning Creates Better Residential Homes.png',
+  },
+  {
+    id: 'premium-plotted-development-chandigarh',
+    metaTitle: 'Premium Plotted Development in Chandigarh | BOX Buildtech Homes',
+    metaDescription: 'Discover premium plotted development in Chandigarh with BOX Buildtech. Explore customised residential construction, efficient project management and quality execution.',
+    title: 'Premium Plotted Development in Chandigarh: From Residential Land to a Bespoke Luxury Home',
+    category: 'Plotted Development',
+    author: 'BOX BUILDtech',
+    date: '2026',
+    image: '/src/assets/Premium Plotted Development in Chandigarh From Residential Land to a Bespoke Luxury Home.png',
+  },
+  {
+    id: 'custom-farm-house-design-chandigarh-nature-luxury',
+    metaTitle: 'Custom Farm House Design in Chandigarh | BOX Buildtech Projects',
+    metaDescription: 'Explore custom farm house design in Chandigarh with BOX Buildtech. Discover nature-inspired living, architectural collaboration and professional farmhouse construction.',
+    title: 'Custom Farm House Design in Chandigarh: Creating a Perfect Balance Between Nature, Luxury and Architecture',
+    category: 'Farm House Design',
+    author: 'BOX BUILDtech',
+    date: '2026',
+    image: '/src/assets/Custom Farm House Design in Chandigarh Creating a Perfect Balance Between Nature, Luxury and Architecture.png',
+  },
+  {
     id: 'site-execution-company-chandigarh',
     metaTitle: 'Site Execution Company Chandigarh | BOX Buildtech Tricity Experts',
     metaDescription: 'Looking for a site execution company Chandigarh? BOX Buildtech supports architects and homeowners with villa construction, site supervision and quality work in Tricity.',

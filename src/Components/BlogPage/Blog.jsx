@@ -27,9 +27,15 @@ import constructionContractorsMohaliImage from '../../assets/Construction contra
 import designBuildMohaliImage from '../../assets/Design and build company in Mohali Why One Team for Design and Construction Delivers Better Homes.png';
 import projectExecutionMohaliImage from '../../assets/Project Execution Company in Mohali Turning Your Dream Home into Reality.png';
 import siteExecutionChandigarhImage from '../../assets/Site Execution Company Chandigarh Bringing Architectural Designs to Life with Precision.png';
+import constructionCompanyMohaliImage from '../../assets/Construction Company in Mohali How Professional Construction Planning Creates Better Residential Homes.png';
+import premiumPlottedDevelopmentImage from '../../assets/Premium Plotted Development in Chandigarh From Residential Land to a Bespoke Luxury Home.png';
+import customFarmHouseDesignImage from '../../assets/Custom Farm House Design in Chandigarh Creating a Perfect Balance Between Nature, Luxury and Architecture.png';
 
 // Image mapping for blogs
 const imageMap = {
+  'construction-company-mohali': constructionCompanyMohaliImage,
+  'premium-plotted-development-chandigarh': premiumPlottedDevelopmentImage,
+  'custom-farm-house-design-chandigarh-nature-luxury': customFarmHouseDesignImage,
   'custom-farm-house-design-chandigarh': customFarmHouseImage,
   'construction-company-chandigarh-pre-construction-planning': preConstructionPlanningImage,
   'how-to-choose-right-construction-company-chandigarh': howToChooseConstructionImage,

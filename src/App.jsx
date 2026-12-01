@@ -1,6 +1,7 @@
 import React, { useEffect, useState, lazy, Suspense } from 'react';
 import { Routes, Route } from 'react-router-dom';
 import PageLoader from './Components/Shared/PageLoader';
+import SEO from './utils/SEO';
 import Navbar       from './Components/Navbar/Navbar';
 import Hero         from './Components/Hero/Hero';
 import MissionVision from './Components/MissionVision/MissionVision';
@@ -151,6 +152,11 @@ const BackToTop = () => {
 /* ── Page Layout ── */
 const HomePage = () => (
   <>
+    <SEO 
+      title="Box BuildTech | Smart Construction & Building Solutions in Chandigarh"
+      description="BOX Buildtech is a trusted construction company in Chandigarh offering luxury villa construction, design & build services, and system-driven project management across Chandigarh, Mohali & New Chandigarh."
+      canonical="/"
+    />
     <Hero />
     <MissionVision />
     {/* <StatsBar /> */}
@@ -169,6 +175,11 @@ const HomePage = () => (
 
 const AboutFullPage = () => (
   <>
+    <SEO 
+      title="About Us | Box BuildTech - Leading Construction Company in Chandigarh"
+      description="Learn about BOX Buildtech, a trusted construction and development company delivering innovative building solutions across Chandigarh, Mohali & New Chandigarh."
+      canonical="/about"
+    />
     <Suspense fallback={null}><AboutPage /></Suspense>
     <Footer />
   </>
@@ -176,6 +187,11 @@ const AboutFullPage = () => (
 
 const ContactUsFullPage = () => (
   <>
+    <SEO 
+      title="Contact Us | Box BuildTech - Get in Touch for Construction Services"
+      description="Contact BOX Buildtech for your construction needs in Chandigarh. Call +91-7657945469 or email info@boxbuildtech.com for luxury villa construction and building services."
+      canonical="/contact"
+    />
     <Suspense fallback={null}><ContactUsPage /></Suspense>
     <Footer />
   </>
@@ -183,6 +199,11 @@ const ContactUsFullPage = () => (
 
 const PortfolioFullPage = () => (
   <>
+    <SEO 
+      title="Our Portfolio | Box BuildTech Construction Projects in Chandigarh"
+      description="Explore BOX Buildtech's portfolio of luxury villa construction, residential buildings, and premium construction projects in Chandigarh, Mohali & New Chandigarh."
+      canonical="/portfolio"
+    />
     <Suspense fallback={null}><PortfolioPage /></Suspense>
     <Footer />
   </>
@@ -213,7 +234,14 @@ export default function App() {
       <Routes>
         {/* Client Portal — no main Navbar, has its own sidebar nav */}
         <Route path="/client-portal" element={
-          <Suspense fallback={null}><ClientPortalPage /></Suspense>
+          <>
+            <SEO 
+              title="Client Portal | Box BuildTech"
+              description="Access your BOX Buildtech client portal to track your construction project, view documents, and communicate with our team."
+              canonical="/client-portal"
+            />
+            <Suspense fallback={null}><ClientPortalPage /></Suspense>
+          </>
         } />
 
         {/* All other pages — with main Navbar */}
@@ -224,17 +252,66 @@ export default function App() {
               <Route path="/"                                    element={<HomePage />}               />
               <Route path="/about"                               element={<Suspense fallback={null}><AboutFullPage /></Suspense>}     />
               <Route path="/contact"                             element={<Suspense fallback={null}><ContactUsFullPage /></Suspense>} />
-              <Route path="/services/luxury-palace-houses"       element={<Suspense fallback={null}><LuxuryPalaceHouses /></Suspense>}      />
-              <Route path="/services/large-luxury-farm-houses"   element={<Suspense fallback={null}><LargeLuxuryFarmHouses /></Suspense>}    />
-              <Route path="/services/luxury-residential"         element={<Suspense fallback={null}><LuxuryResidential /></Suspense>}        />
-              <Route path="/services/premium-plotted-residences" element={<Suspense fallback={null}><PremiumPlottedResidences /></Suspense>} />
+              <Route path="/services/luxury-palace-houses"       element={<Suspense fallback={null}>
+                <SEO 
+                  title="Luxury Palace Houses | Box BuildTech - Premium Villa Construction"
+                  description="Experience luxury palace house construction by BOX Buildtech. We build premium villas and palace-style residences in Chandigarh with superior craftsmanship."
+                  canonical="/services/luxury-palace-houses"
+                />
+                <LuxuryPalaceHouses />
+              </Suspense>}      />
+              <Route path="/services/large-luxury-farm-houses"   element={<Suspense fallback={null}>
+                <SEO 
+                  title="Large Luxury Farm Houses | Box BuildTech Construction Services"
+                  description="Build your dream luxury farm house with BOX Buildtech. Expert construction of large, spacious farm houses in Chandigarh and surrounding areas."
+                  canonical="/services/large-luxury-farm-houses"
+                />
+                <LargeLuxuryFarmHouses />
+              </Suspense>}    />
+              <Route path="/services/luxury-residential"         element={<Suspense fallback={null}>
+                <SEO 
+                  title="Luxury Residential Construction | Box BuildTech Chandigarh"
+                  description="Premium luxury residential construction services by BOX Buildtech. Building high-end homes and residences in Chandigarh with exceptional quality."
+                  canonical="/services/luxury-residential"
+                />
+                <LuxuryResidential />
+              </Suspense>}        />
+              <Route path="/services/premium-plotted-residences" element={<Suspense fallback={null}>
+                <SEO 
+                  title="Premium Plotted Residences | Box BuildTech Design & Build"
+                  description="Develop premium plotted residences with BOX Buildtech. Expert design and construction services for plotted developments in Chandigarh region."
+                  canonical="/services/premium-plotted-residences"
+                />
+                <PremiumPlottedResidences />
+              </Suspense>} />
               <Route path="/portfolio"                           element={<Suspense fallback={null}><PortfolioFullPage /></Suspense>} />
               <Route path="/projects/:slug"                      element={<ProjectDetailFullPage />} />
-              <Route path="/blog"                                element={<Suspense fallback={null}><BlogPage /></Suspense>} />
+              <Route path="/blog"                                element={<Suspense fallback={null}>
+                <SEO 
+                  title="Blog | Box BuildTech - Construction Insights & Updates"
+                  description="Read the latest construction insights, tips, and project updates from BOX Buildtech. Stay informed about building trends in Chandigarh."
+                  canonical="/blog"
+                />
+                <BlogPage />
+              </Suspense>} />
               <Route path="/blog/:slug"                          element={<Suspense fallback={null}><BlogDetailPage /></Suspense>} />
               
-              <Route path="/portal"                              element={<Suspense fallback={null}><PortalPage /></Suspense>}        />
-              <Route path="/alignment-session"                   element={<Suspense fallback={null}><AlignmentSession /></Suspense>}  />
+              <Route path="/portal"                              element={<Suspense fallback={null}>
+                <SEO 
+                  title="Portal | Box BuildTech"
+                  description="Access BOX Buildtech portal for construction services and project management."
+                  canonical="/portal"
+                />
+                <PortalPage />
+              </Suspense>}        />
+              <Route path="/alignment-session"                   element={<Suspense fallback={null}>
+                <SEO 
+                  title="Alignment Session | Box BuildTech"
+                  description="Schedule an alignment session with BOX Buildtech to discuss your construction project requirements."
+                  canonical="/alignment-session"
+                />
+                <AlignmentSession />
+              </Suspense>}  />
               <Route path="*"                                    element={<HomePage />}               />
             </Routes>
             <BackToTop />
