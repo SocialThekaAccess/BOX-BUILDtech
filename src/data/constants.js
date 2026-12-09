@@ -238,6 +238,26 @@ export const FOOTER = {
 // ============================================================
 export const BLOGS = [
   {
+    id: 'construction-collaboration-for-architects-design-intact',
+    metaTitle: 'Construction Collaboration for Architects: A Practical Guide 2027',
+    metaDescription: 'Construction collaboration for architects works best when design intent survives the site. See how a build partner protects drawings, budgets and timelines in Punjab.',
+    title: 'Construction Collaboration for Architects: How to Keep Your Design Intact from Drawing Board to Handover',
+    category: 'Architect Collaboration',
+    author: 'BOX BUILDtech',
+    date: '2027',
+    image: '/src/assets/Construction Collaboration for Architects.png',
+  },
+  {
+    id: 'hiring-building-contractors-chandigarh-10-checks',
+    metaTitle: 'Building Contractors in Chandigarh: 10 Checks Before You Sign',
+    metaDescription: 'Hiring building contractors in Chandigarh? Use these 10 checks on experience, BOQs, contracts, payment stages and site quality to avoid delays and costly overruns.',
+    title: 'Hiring Building Contractors in Chandigarh? 10 Checks to Make Before You Sign the Contract',
+    category: 'Contractor Selection',
+    author: 'BOX BUILDtech',
+    date: '2027',
+    image: '/src/assets/Hiring Building Contractors in Chandigarh.png',
+  },
+  {
     id: 'construction-company-mohali',
     metaTitle: 'Construction Company in Mohali | BOX Buildtech Building Experts',
     metaDescription: 'Looking for a construction company in Mohali? BOX Buildtech brings structured planning, skilled civil execution, transparent reporting and quality to residential projects.',
@@ -486,25 +506,5 @@ export const BLOGS = [
     author: 'BOX BUILDtech',
     date: '2026',
     image: '/src/assets/Premium Residential Plots in Chandigarh, Luxury Plotted Residences in Mohali.png',
-  },
-  {
-    id: 'construction-collaboration-for-architects-design-intact',
-    metaTitle: 'Construction Collaboration for Architects: A Practical Guide 2027',
-    metaDescription: 'Construction collaboration for architects works best when design intent survives the site. See how a build partner protects drawings, budgets and timelines in Punjab.',
-    title: 'Construction Collaboration for Architects: How to Keep Your Design Intact from Drawing Board to Handover',
-    category: 'Architect Collaboration',
-    author: 'BOX BUILDtech',
-    date: '2027',
-    image: '/src/assets/Construction Collaboration for Architects.png',
-  },
-  {
-    id: 'hiring-building-contractors-chandigarh-10-checks',
-    metaTitle: 'Building Contractors in Chandigarh: 10 Checks Before You Sign',
-    metaDescription: 'Hiring building contractors in Chandigarh? Use these 10 checks on experience, BOQs, contracts, payment stages and site quality to avoid delays and costly overruns.',
-    title: 'Hiring Building Contractors in Chandigarh? 10 Checks to Make Before You Sign the Contract',
-    category: 'Contractor Selection',
-    author: 'BOX BUILDtech',
-    date: '2027',
-    image: '/src/assets/Hiring Building Contractors in Chandigarh.png',
   },
 ];
