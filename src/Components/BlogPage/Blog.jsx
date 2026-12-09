@@ -30,7 +30,7 @@ import siteExecutionChandigarhImage from '../../assets/Site Execution Company Ch
 import constructionCompanyMohaliImage from '../../assets/Construction Company in Mohali How Professional Construction Planning Creates Better Residential Homes.png';
 import premiumPlottedDevelopmentImage from '../../assets/Premium Plotted Development in Chandigarh From Residential Land to a Bespoke Luxury Home.png';
 import customFarmHouseDesignImage from '../../assets/Custom Farm House Design in Chandigarh Creating a Perfect Balance Between Nature, Luxury and Architecture.png';
-import constructionCollaborationArchitectsImage from '../../assets/Construction Collaboration for Architects.png';
+import constructionCollaborationArchitectsImage from '../../assets/Construction Collaboration for Architects How to Keep Your Design Intact from Drawing Board to Handover.png';
 import hiringBuildingContractorsImage from '../../assets/Hiring Building Contractors in Chandigarh.png';
 
 // Image mapping for blogs

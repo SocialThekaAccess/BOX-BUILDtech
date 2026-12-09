@@ -245,7 +245,7 @@ export const BLOGS = [
     category: 'Architect Collaboration',
     author: 'BOX BUILDtech',
     date: '2027',
-    image: '/src/assets/Construction Collaboration for Architects.png',
+    image: '/src/assets/Construction Collaboration for Architects How to Keep Your Design Intact from Drawing Board to Handover.png',
   },
   {
     id: 'hiring-building-contractors-chandigarh-10-checks',
