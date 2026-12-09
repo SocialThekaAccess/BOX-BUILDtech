@@ -255,7 +255,7 @@ export const BLOGS = [
     category: 'Contractor Selection',
     author: 'BOX BUILDtech',
     date: '2027',
-    image: '/src/assets/Hiring Building Contractors in Chandigarh.png',
+    image: '/src/assets/Hiring Building Contractors in Chandigarh 10 Checks to Make Before You Sign the Contract.png',
   },
   {
     id: 'construction-company-mohali',
