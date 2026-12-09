@@ -4767,7 +4767,7 @@ const blogContent = {
     category: 'ARCHITECT COLLABORATION',
     title: 'Construction Collaboration for Architects: How to Keep Your Design Intact from Drawing Board to Handover',
     author: 'BOX BUILDtech',
-    date: 'January 15, 2027',
+    date: 'December 9, 2026',
     readTime: '22 min read',
     image: constructionCollaborationArchitectsImage,
     content: (
@@ -4893,7 +4893,7 @@ const blogContent = {
     category: 'CONTRACTOR SELECTION',
     title: 'Hiring Building Contractors in Chandigarh? 10 Checks to Make Before You Sign the Contract',
     author: 'BOX BUILDtech',
-    date: 'January 20, 2027',
+    date: 'December 9, 2026',
     readTime: '24 min read',
     image: hiringBuildingContractorsImage,
     content: (
