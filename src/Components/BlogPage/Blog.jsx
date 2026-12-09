@@ -76,6 +76,9 @@ const blogData = BLOGS.map((blog, index) => ({
   readTime: '10 MIN READ',
 }));
 
+console.log('Total blogs loaded:', BLOGS.length);
+console.log('Blog titles:', BLOGS.map(b => b.title));
+
 const categories = [
   { name: 'Luxury Palace Houses', count: 8 },
   { name: 'Large Luxury Farm Houses', count: 6 },
