@@ -238,6 +238,26 @@ export const FOOTER = {
 // ============================================================
 export const BLOGS = [
   {
+    id: 'experienced-civil-contractor-chandigarh',
+    metaTitle: 'Experienced Civil Contractor Chandigarh: 12 Key Questions to Ask',
+    metaDescription: 'Hiring an experienced civil contractor Chandigarh property owners can trust? Ask 12 questions on contracts, payments, safety and construction outsourcing in Chandigarh.',
+    title: 'Experienced Civil Contractor Chandigarh: 12 Questions to Ask Before You Sign a Construction Contract',
+    category: 'Civil Contractors',
+    author: 'BOX BUILDtech',
+    date: '2026',
+    image: '/src/assets/Experienced Civil Contractor Chandigarh 12 Questions to Ask Before You Sign a Construction Contract.png',
+  },
+  {
+    id: 'project-management-and-construction-chandigarh',
+    metaTitle: 'Project Management and Construction Chandigarh: Build Smart Guide',
+    metaDescription: 'Looking for project management and construction Chandigarh services? Learn GMADA and Chandigarh approvals, cost control, quality checks and turnkey contract tips.',
+    title: 'Project Management and Construction Chandigarh: How to Keep Your Build On Time, On Budget and Approved',
+    category: 'Project Management',
+    author: 'BOX BUILDtech',
+    date: '2026',
+    image: '/src/assets/Project Management and Construction Chandigarh How to Keep Your Build On Time, On Budget and Approved.png',
+  },
+  {
     id: 'construction-collaboration-for-architects-design-intact',
     metaTitle: 'Construction Collaboration for Architects: A Practical Guide 2027',
     metaDescription: 'Construction collaboration for architects works best when design intent survives the site. See how a build partner protects drawings, budgets and timelines in Punjab.',

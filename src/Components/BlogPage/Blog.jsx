@@ -32,6 +32,8 @@ import premiumPlottedDevelopmentImage from '../../assets/Premium Plotted Develop
 import customFarmHouseDesignImage from '../../assets/Custom Farm House Design in Chandigarh Creating a Perfect Balance Between Nature, Luxury and Architecture.png';
 import constructionCollaborationArchitectsImage from '../../assets/Construction Collaboration for Architects How to Keep Your Design Intact from Drawing Board to Handover.png';
 import hiringBuildingContractorsImage from '../../assets/Hiring Building Contractors in Chandigarh 10 Checks to Make Before You Sign the Contract.png';
+import projectManagementChandigarhImage from '../../assets/Project Management and Construction Chandigarh How to Keep Your Build On Time, On Budget and Approved.png';
+import experiencedCivilContractorImage from '../../assets/Experienced Civil Contractor Chandigarh 12 Questions to Ask Before You Sign a Construction Contract.png';
 
 // Image mapping for blogs
 const imageMap = {
@@ -62,6 +64,8 @@ const imageMap = {
   'site-execution-company-chandigarh': siteExecutionChandigarhImage,
   'construction-collaboration-for-architects-design-intact': constructionCollaborationArchitectsImage,
   'hiring-building-contractors-chandigarh-10-checks': hiringBuildingContractorsImage,
+  'project-management-and-construction-chandigarh': projectManagementChandigarhImage,
+  'experienced-civil-contractor-chandigarh': experiencedCivilContractorImage,
 };
 
 // Transform BLOGS data from constants to match the component's expected format
